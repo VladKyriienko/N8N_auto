@@ -32,7 +32,7 @@ services:
         max-file: '3'
 
   n8n:
-    image: n8nio/n8n:2.35.2
+    image: n8nio/n8n:2.35.7
     container_name: n8n-app
     restart: unless-stopped
     depends_on:
