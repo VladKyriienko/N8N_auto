@@ -2,7 +2,7 @@ name: n8n
 
 services:
   postgres:
-    image: postgres:16.14-alpine
+    image: postgres:17.11-alpine
     container_name: n8n-postgres
     restart: unless-stopped
     environment:
@@ -93,7 +93,7 @@ services:
         max-file: '3'
 
   ngrok:
-    image: ngrok/ngrok:3-alpine
+    image: ngrok/ngrok:3.39.11-alpine
     container_name: n8n-ngrok
     restart: unless-stopped
     depends_on:
@@ -114,7 +114,7 @@ services:
         max-file: '3'
 
   postgres-backup:
-    image: prodrigestivill/postgres-backup-local:16-alpine
+    image: prodrigestivill/postgres-backup-local:17-alpine
     container_name: n8n-postgres-backup
     restart: unless-stopped
     depends_on:
